@@ -1,0 +1,8 @@
+node_modules
+dist
+data/inquiries.json
+data/assets.json
+contracts/artifacts
+_ref_slices
+.DS_Store
+package-lock.json
